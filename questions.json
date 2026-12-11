@@ -1,0 +1,266 @@
+[
+  {
+    "subject": "CDP",
+    "question": "निकटस्थ विकास क्षेत्र (ZPD) किससे संबंधित है?",
+    "options": [
+      "Piaget",
+      "Vygotsky",
+      "Skinner",
+      "Pavlov"
+    ],
+    "answer": 1,
+    "explanation": "Vygotsky: learning with guidance / मार्गदर्शन से सीखना।"
+  },
+  {
+    "subject": "CDP",
+    "question": "समावेशी शिक्षा का उद्देश्य क्या है?",
+    "options": [
+      "Selection",
+      "Equal learning opportunities",
+      "Segregation",
+      "Ranking"
+    ],
+    "answer": 1,
+    "explanation": "Inclusion supports all learners / सभी बच्चों को अवसर।"
+  },
+  {
+    "subject": "CDP",
+    "question": "Cognitive development theory was proposed by whom?",
+    "options": [
+      "Piaget",
+      "Pavlov",
+      "Skinner",
+      "Freud"
+    ],
+    "answer": 0,
+    "explanation": "Piaget studied stages of cognitive development / संज्ञानात्मक विकास।"
+  },
+  {
+    "subject": "Hindi",
+    "question": "विद्यालय में कौन-सी संधि है?",
+    "options": [
+      "दीर्घ",
+      "गुण",
+      "वृद्धि",
+      "व्यंजन"
+    ],
+    "answer": 0,
+    "explanation": "विद्या + आलय = विद्यालय।"
+  },
+  {
+    "subject": "Hindi",
+    "question": "जो कभी न मरे उसे क्या कहते हैं?",
+    "options": [
+      "अजर",
+      "अमर",
+      "अटल",
+      "अचल"
+    ],
+    "answer": 1,
+    "explanation": "अमर का अर्थ है मृत्यु रहित।"
+  },
+  {
+    "subject": "English",
+    "question": "He is ___ honest man.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "answer": 1,
+    "explanation": "Honest begins with a vowel sound / स्वर ध्वनि।"
+  },
+  {
+    "subject": "English",
+    "question": "Plural of child?",
+    "options": [
+      "Childs",
+      "Children",
+      "Childes",
+      "Childrens"
+    ],
+    "answer": 1,
+    "explanation": "Children is an irregular plural."
+  },
+  {
+    "subject": "SST",
+    "question": "भारतीय संविधान कब लागू हुआ?",
+    "options": [
+      "1947",
+      "1950",
+      "1949",
+      "1952"
+    ],
+    "answer": 1,
+    "explanation": "26 January 1950 / 26 जनवरी 1950।"
+  },
+  {
+    "subject": "SST",
+    "question": "हड़प्पा सभ्यता का प्रमुख बंदरगाह कौन-सा था?",
+    "options": [
+      "Harappa",
+      "Lothal",
+      "Kalibangan",
+      "Ropar"
+    ],
+    "answer": 1,
+    "explanation": "Lothal is in Gujarat / लोथल गुजरात में है।"
+  },
+  {
+    "subject": "SST",
+    "question": "मौलिक कर्तव्य किस संशोधन से जोड़े गए?",
+    "options": [
+      "44th",
+      "42nd",
+      "73rd",
+      "86th"
+    ],
+    "answer": 1,
+    "explanation": "42nd Amendment, 1976 / 42वां संशोधन।"
+  },
+  {
+    "subject": "SST",
+    "question": "मौसम की अधिकांश घटनाएं किस परत में होती हैं?",
+    "options": [
+      "Stratosphere",
+      "Mesosphere",
+      "Troposphere",
+      "Thermosphere"
+    ],
+    "answer": 2,
+    "explanation": "Troposphere / क्षोभमंडल।"
+  },
+  {
+    "subject": "Maths",
+    "question": "25% of 200?",
+    "options": [
+      "25",
+      "40",
+      "50",
+      "75"
+    ],
+    "answer": 2,
+    "explanation": "200 × 25 / 100 = 50."
+  },
+  {
+    "subject": "Maths",
+    "question": "LCM of 12 and 18?",
+    "options": [
+      "6",
+      "24",
+      "36",
+      "48"
+    ],
+    "answer": 2,
+    "explanation": "LCM / लघुत्तम समापवर्त्य = 36."
+  },
+  {
+    "subject": "Science",
+    "question": "Plants prepare food by which process?",
+    "options": [
+      "Respiration",
+      "Photosynthesis",
+      "Digestion",
+      "Transpiration"
+    ],
+    "answer": 1,
+    "explanation": "Photosynthesis / प्रकाश संश्लेषण।"
+  },
+  {
+    "subject": "Science",
+    "question": "SI unit of force?",
+    "options": [
+      "Joule",
+      "Watt",
+      "Newton",
+      "Pascal"
+    ],
+    "answer": 2,
+    "explanation": "Newton / न्यूटन।"
+  },
+  {
+    "subject": "EVS",
+    "question": "जल संरक्षण का उपाय क्या है?",
+    "options": [
+      "Waste water",
+      "Rainwater harvesting",
+      "Cut trees",
+      "Dump waste"
+    ],
+    "answer": 1,
+    "explanation": "Rainwater harvesting / वर्षा जल संचयन।"
+  },
+  {
+    "subject": "EVS",
+    "question": "Which is a renewable resource?",
+    "options": [
+      "Coal",
+      "Oil",
+      "Solar energy",
+      "Natural gas"
+    ],
+    "answer": 2,
+    "explanation": "Solar energy / सौर ऊर्जा।"
+  },
+  {
+    "subject": "CDP",
+    "question": "Formative assessment का उद्देश्य क्या है? / What is its purpose?",
+    "options": [
+      "Ranking",
+      "Improve learning / सीखने में सुधार",
+      "Punishment",
+      "Certification"
+    ],
+    "answer": 1,
+    "explanation": "Formative assessment guides ongoing learning. / निर्माणात्मक आकलन सीखने में सुधार करता है।"
+  },
+  {
+    "subject": "SST",
+    "question": "Which body makes laws at Union level? / संघ स्तर पर कानून कौन बनाता है?",
+    "options": [
+      "Parliament / संसद",
+      "Supreme Court",
+      "Election Commission",
+      "RBI"
+    ],
+    "answer": 0,
+    "explanation": "Parliament is the Union legislature. / संसद संघ की विधायिका है।"
+  },
+  {
+    "subject": "Maths",
+    "question": "What is 3/4 of 20? / 20 का तीन चौथाई?",
+    "options": [
+      "5",
+      "10",
+      "15",
+      "18"
+    ],
+    "answer": 2,
+    "explanation": "3 × 20 ÷ 4 = 15. / उत्तर 15 है।"
+  },
+  {
+    "subject": "Science",
+    "question": "Which organ pumps blood? / रक्त कौन पंप करता है?",
+    "options": [
+      "Lungs",
+      "Heart / हृदय",
+      "Kidney",
+      "Liver"
+    ],
+    "answer": 1,
+    "explanation": "The heart pumps blood. / हृदय रक्त पंप करता है।"
+  },
+  {
+    "subject": "EVS",
+    "question": "Which method reduces waste? / कचरा कम करने का उपाय?",
+    "options": [
+      "Reuse / पुनः उपयोग",
+      "Burn plastic",
+      "Litter",
+      "Waste food"
+    ],
+    "answer": 0,
+    "explanation": "Reuse reduces waste. / पुनः उपयोग से कचरा घटता है।"
+  }
+]
